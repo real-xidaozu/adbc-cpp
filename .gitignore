@@ -1,0 +1,13 @@
+# IDE folders
+.vscode/
+.idea/
+.devcontainer/
+.qtcreator/
+
+# Hidden folders
+.cache*/
+.build*/
+
+# Others
+build/
+log/
